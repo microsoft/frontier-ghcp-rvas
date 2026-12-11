@@ -380,7 +380,7 @@ charts, and Azure deployment are optional.
 
 **Team**: Cross-functional team of 4-6 (Product Owner, Backend Dev, Frontend Dev, QA, DevOps, optional BA)
 **Duration**: 4-6 hours (five-hour team core)
-**Skills**: GitHub Spark, GitHub Issues/Projects, Express.js/FastAPI, React/Vue, Playwright, Docker, Azure, Terraform
+**Skills**: GitHub Copilot app or VS Code prototyping, GitHub Issues/Projects, Express.js/FastAPI, React/Vue, Playwright, Docker, Azure, Terraform
 **Copilot Focus**: PO planning and user stories, developer code generation, QA test automation, DevOps infrastructure
 
 Build CityPulse as a cross-functional team. The core covers reports and upcoming

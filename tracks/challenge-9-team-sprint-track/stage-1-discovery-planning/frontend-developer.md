@@ -12,7 +12,7 @@ Use your ui-builder agent to review component structure.
    - Create a basic layout component (header, sidebar, main content area)
    - Add a placeholder home page
 
-2. Clone the Spark handover repo and study the generated code. It defines the agreed screens, data model, and user flows. Decide which components to keep, adapt, or rewrite for your chosen framework. Treat the export as a visual and structural reference. You don't have to ship its code.
+2. **Build the prototype with the PO** -- Once the scaffold runs, help the PO generate the report form, reports list, and events pages with Copilot, using mocked data. Review the PR for structure and layout. The merged prototype defines the agreed screens and user flows. Decide which components to keep, adapt, or rewrite as the real application takes shape.
 
 3. **Write custom instructions** -- Add frontend context to `.github/copilot-instructions.md`: framework, component patterns, styling approach (Tailwind, CSS modules, etc.).
 

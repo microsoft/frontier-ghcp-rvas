@@ -5,7 +5,7 @@
 Build the core UI pages. Use mocked data until the backend is ready, then switch to real API calls.
 
 Use Impeccable's `shape` on the report-submission journey before building it.
-Work inside the exported frontend and preserve the Spark handover contract.
+Build on the merged prototype and preserve the agreed screens and user flows.
 Do the review within the stage's UI planning time.
 
 ## Tasks

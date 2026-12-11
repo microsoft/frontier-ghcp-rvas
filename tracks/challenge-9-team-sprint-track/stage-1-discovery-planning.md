@@ -13,20 +13,20 @@ Open your role for the detailed task list:
 
 | Role | Time | Summary |
 |------|------|---------|
-| [Product Owner](stage-1-discovery-planning/product-owner.md) | Full 1.5 hours | Prototype with GitHub Spark, write stories, create GitHub Issues, lead sprint planning |
+| [Product Owner](stage-1-discovery-planning/product-owner.md) | Full 1.5 hours | Prototype with Copilot, write stories, create GitHub Issues, lead sprint planning |
 | [Backend Developer](stage-1-discovery-planning/backend-developer.md) | ~1 hr setup + 30 min planning | Scaffold backend, draft API spec, write custom instructions |
-| [Frontend Developer](stage-1-discovery-planning/frontend-developer.md) | ~1 hr setup + 30 min planning | Scaffold frontend, review Spark prototype, coordinate with backend |
+| [Frontend Developer](stage-1-discovery-planning/frontend-developer.md) | ~1 hr setup + 30 min planning | Scaffold frontend, build prototype pages, coordinate with backend |
 | [QA Engineer](stage-1-discovery-planning/qa-engineer.md) | ~1 hr setup + 30 min planning | Set up Playwright, write test plan, define test data needs |
 | [DevOps Engineer](stage-1-discovery-planning/devops-engineer.md) | ~1 hr setup + 30 min planning | Devcontainer config, CI pipeline, branching strategy |
 | [Business Analyst](stage-1-discovery-planning/business-analyst.md) | ~1 hr + 30 min planning | Refine acceptance criteria, data model, dashboard metrics *(optional role)* |
 
-## The Spark Handover
+## The Prototype Baseline
 
-Before sprint planning, the PO exports the GitHub Spark prototype to a GitHub repository and shares the link. The export defines the agreed screens, user flows, and data model.
+Before sprint planning, the PO and frontend developer build a clickable prototype of the core screens in the team repository, using Copilot in the GitHub Copilot app or VS Code. It runs on mocked data. The merged prototype defines the agreed screens and user flows.
 
-Everyone clones and reviews the repo. The frontend developer studies the component structure and page layouts. The backend developer looks at the data model and the API patterns the UI implies.
+Everyone pulls the repo and reviews the prototype. The backend developer checks the data the screens imply against the draft API spec.
 
-After export, make all changes through branches, pull requests, and code review. Do not return to Spark. The repository is the source of truth.
+After the merge, make all changes through branches, pull requests, and code review. The repository is the source of truth.
 
 ## Sync Point: Sprint Planning Meeting (at ~1:00)
 
