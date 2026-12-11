@@ -4,7 +4,7 @@
 
 | Stage | Name | Duration | What Happens |
 |-------|------|----------|--------------|
-| 1 | [Discovery and Sprint Planning](stage-1-discovery-planning.md) | 60 min | Setup, Spark handover, core stories, manual skill install |
+| 1 | [Discovery and Sprint Planning](stage-1-discovery-planning.md) | 60 min | Setup, prototype baseline, core stories, manual skill install |
 | 2 | [Sprint 1 -- Core Features](stage-2-sprint-1-build.md) | 120 min | Parallel build: report/event API, UI, tests |
 | 3 | [Sprint 2 -- Integration and Polish](stage-3-sprint-2-integration.md) | 90 min | Integration, one QA-verified Impeccable improvement |
 | 4 | [Ship and Demo](stage-4-deploy-demo.md) | 30 min | Tested demo and retrospective |
@@ -28,7 +28,7 @@ Follow your role through all five stages with the tables below, or open a stage 
 
 | Stage | Link | Focus |
 |-------|------|-------|
-| 1 | [Discovery and Planning](stage-1-discovery-planning/product-owner.md) | Spark prototype, user stories, GitHub Issues, sprint planning |
+| 1 | [Discovery and Planning](stage-1-discovery-planning/product-owner.md) | Copilot prototype, user stories, GitHub Issues, sprint planning |
 | 2 | [Sprint 1](stage-2-sprint-1-build/product-owner.md) | PR reviews, bug triage, Sprint 2 backlog, board management |
 | 3 | [Sprint 2](stage-3-sprint-2-integration/product-owner.md) | Bug triage, release notes, demo outline |
 | 4 | [Ship and Demo](stage-4-deploy-demo/product-owner.md) | Final acceptance, lead demo, run retrospective |
@@ -48,7 +48,7 @@ Follow your role through all five stages with the tables below, or open a stage 
 
 | Stage | Link | Focus |
 |-------|------|-------|
-| 1 | [Discovery and Planning](stage-1-discovery-planning/frontend-developer.md) | Scaffold project, review Spark prototype, coordinate API |
+| 1 | [Discovery and Planning](stage-1-discovery-planning/frontend-developer.md) | Scaffold project, build prototype pages, coordinate API |
 | 2 | [Sprint 1](stage-2-sprint-1-build/frontend-developer.md) | Report form, reports list, events list, navigation |
 | 3 | [Sprint 2](stage-3-sprint-2-integration/frontend-developer.md) | Connect to real API, dashboard, responsive design |
 | 4 | [Ship and Demo](stage-4-deploy-demo/frontend-developer.md) | Critical UI fixes, visual polish, demo contribution |

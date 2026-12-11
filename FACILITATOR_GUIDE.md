@@ -323,12 +323,12 @@ Allow 1-2 hours.
 
 - Coordinating between PO, developers, QA, and DevOps in parallel
 - Managing scope when multiple people contribute to the same codebase
-- Converting the Spark prototype into a development repository
+- Agreeing on the prototype baseline before developers diverge from it
 
 **Facilitation tips:**
 
 - Requires a team of 4-6 people, not for solo participants
-- The PO drives the first stage; make sure they have GitHub Spark access
+- The PO drives the first stage; make sure they can run Copilot in the GitHub Copilot app or VS Code
 - Help the team stick to timeboxes for sprint planning
 - Intervene if the team skips sprint planning or standup sync points
 

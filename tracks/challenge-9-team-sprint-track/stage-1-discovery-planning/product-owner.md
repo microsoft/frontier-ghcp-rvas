@@ -8,17 +8,17 @@ Before writing backlog stories, review feature ideas and trade-offs with your Pr
 
 1. **Read the stakeholder brief** -- Open the [stakeholder brief](../../../challenges/challenge-9-team-sprint/docs/stakeholder-brief.md) and learn the requirements. It is your specification from the "client."
 
-2. **Prototype with GitHub Spark** -- Go to [github.com/spark](https://github.com/spark) (requires a GitHub Copilot license) and use GitHub Spark to build a quick interactive prototype of CityPulse. Describe the screens in natural language:
+2. **Prototype with Copilot** -- In the team repository, use Copilot in the GitHub Copilot app or VS Code to build a quick interactive prototype of CityPulse on a branch. Work with the frontend developer, who scaffolds the project first. Describe the screens in natural language and use mocked data:
    - A form where residents submit issue reports (title, description, category, location)
    - A page listing all reported issues with colored status badges
    - A page showing upcoming community events
    - A dashboard with basic stats
 
-3. **Export Spark to a repository (the handover)** -- Once the prototype looks right, export the Spark app into a new GitHub repository under the team's GitHub organization (or your personal account). Share the link with everyone.
+3. **Review and merge the prototype (the baseline)** -- Run the prototype in a browser and check each screen against the stakeholder brief. Open a PR, get the frontend developer's review, and merge it.
 
-   This repo is the **contract** between the PO and the developers. The screens, data model, and user flows in the export define what the team agreed to build. Developers clone it and use the code as a reference or adapt it into the application architecture. The frontend developer reviews the component structure and page layout, then decides what to keep, rewrite, or discard.
+   The merged prototype is the **baseline** between the PO and the developers. Its screens and user flows define what the team agreed to build. The frontend developer decides what to keep, rewrite, or discard.
 
-   > **Do not return to Spark after export.** Make further changes through branches, PRs, and code review. The repository is the source of truth.
+   > **After the merge, change the prototype only through branches, PRs, and code review.** The repository is the source of truth.
 
 4. **Write the product vision** -- Create `docs/product-vision.md` in the challenge folder. Include: problem statement, target users, key features for this sprint, and what success looks like.
 
@@ -41,8 +41,8 @@ Before writing backlog stories, review feature ideas and trade-offs with your Pr
 
 ## Verification
 
-- [ ] GitHub Spark prototype created
-- [ ] Spark app exported to a GitHub repository and link shared with team
+- [ ] Prototype built with Copilot on a branch in the team repository
+- [ ] Prototype reviewed in a browser, approved by the frontend developer, and merged
 - [ ] Product vision document written
 - [ ] At least 10 GitHub Issues created with labels, priorities, and assignments
 - [ ] GitHub Project board set up with Sprint 1 column populated

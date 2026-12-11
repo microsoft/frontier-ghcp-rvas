@@ -44,13 +44,13 @@ The team chooses their stack together. Recommended options:
 - **Database:** SQLite for development, PostgreSQL for production (optional)
 - **Testing:** Playwright for E2E, Jest or pytest for unit tests
 - **Infrastructure:** GitHub Codespaces (devcontainers), GitHub Actions
-- **Collaboration:** GitHub Issues, GitHub Projects, GitHub Spark
+- **Collaboration:** GitHub Issues, GitHub Projects, GitHub Copilot app or VS Code
 - **UI review:** Impeccable, installed manually by the frontend developer
 
 ## How this track works
 
-1. The PO prototypes an idea with GitHub Spark, exports it to a GitHub repository, and creates stories and a backlog in GitHub Issues. The export becomes the development contract. Do not return to Spark after handover. Other roles set up tooling and project scaffolding.
-2. **Sprint 1** -- All roles work in parallel on their piece. Developers build core features (using the Spark handover repo as reference), QA writes tests, DevOps sets up infrastructure, the PO manages the board and reviews PRs.
+1. The PO prototypes the core screens with Copilot in the team repository, reviews them in a browser, and creates stories and a backlog in GitHub Issues. The merged prototype and the stories are the baseline for development. Other roles set up tooling and project scaffolding.
+2. **Sprint 1** -- All roles work in parallel on their piece. Developers build core features (adapting the prototype), QA writes tests, DevOps sets up infrastructure, the PO manages the board and reviews PRs.
 3. **Sprint 2** -- The team integrates, adds advanced features, fixes bugs, and starts deploying.
 4. **Ship and Demo** -- Production deployment, final testing, demo, retrospective.
 
@@ -87,7 +87,7 @@ The devcontainer is at `.devcontainer/challenge-9-team-sprint/` with Node.js LTS
 The frontend developer follows the [shared manual installation and discovery checks](getting-started.md#5-install-impeccable-when-your-track-uses-it)
 after clean setup. Preflight a source file in the exported frontend. Use `shape`
 for the report-submission journey in Stage 2, then review the working form and
-reports list in Stage 3. Preserve the Spark handover contract. QA checks one
+reports list in Stage 3. Preserve the agreed prototype behavior. QA checks one
 accepted improvement against the story's acceptance criteria; the dashboard
 stays optional.
 
@@ -98,7 +98,7 @@ The team shares one `.github/copilot-instructions.md`, and everyone contributes 
 - The project name (CityPulse) and what it does
 - The team's chosen tech stack (backend framework, frontend framework, database)
 - Code conventions the team agreed on (naming, file structure, API patterns)
-- Non-negotiable: work from the exported Spark handover repo and do not return to Spark once development starts
+- Non-negotiable: build on the merged prototype and change it only through branches, pull requests, and review
 
 Keep role-specific context in each person's agent definition.
 
@@ -117,7 +117,7 @@ Agree on the roster during sprint planning.
 Agree on shared workflow skills for board updates and handoffs:
 
 - A Sprint Board Sync Skill updates issue status, links the PR, and records scope changes after each merge.
-- A Discovery Handoff Skill checks the Spark export against the development team's needs and records what is out of scope before Sprint 1.
+- A Discovery Handoff Skill checks the prototype against the development team's needs and records what is out of scope before Sprint 1.
 
 Search the shared [examples guidance](getting-started.md#4-learn-from-examples-then-write-your-own) for terms like "team sprint agents", "issue sync skill", and "cross-functional instructions" before you draft your own.
 
